@@ -1,0 +1,447 @@
+{
+  "@@locale": "en",
+  "appTitle": "Agriverse",
+  "@appTitle": {
+    "description": "The application title"
+  },
+  "farmBright": "Farm Bright.",
+  "@farmBright": {
+    "description": "Splash screen tagline part 1"
+  },
+  "harvestRight": "Harvest Right.",
+  "@harvestRight": {
+    "description": "Splash screen tagline part 2"
+  },
+  "login": "LOGIN",
+  "@login": {
+    "description": "Login button text"
+  },
+  "signUp": "SIGN UP",
+  "@signUp": {
+    "description": "Sign up button text"
+  },
+  "signIn": "Sign In",
+  "@signIn": {
+    "description": "Sign in link text"
+  },
+  "email": "Email",
+  "@email": {
+    "description": "Email label"
+  },
+  "phone": "Phone",
+  "@phone": {
+    "description": "Phone label"
+  },
+  "phoneNumber": "Phone Number",
+  "@phoneNumber": {
+    "description": "Phone number input hint"
+  },
+  "password": "Password",
+  "@password": {
+    "description": "Password input hint"
+  },
+  "dontHaveAccount": "Don't have an account? ",
+  "@dontHaveAccount": {
+    "description": "Sign up prompt text"
+  },
+  "haveAccount": "Have an account? ",
+  "@haveAccount": {
+    "description": "Sign in prompt text"
+  },
+  "continueAsGuest": "Continue as Guest",
+  "@continueAsGuest": {
+    "description": "Continue as guest link"
+  },
+  "farmer": "FARMER",
+  "@farmer": {
+    "description": "Farmer role label"
+  },
+  "consumer": "CONSUMER",
+  "@consumer": {
+    "description": "Consumer role label"
+  },
+  "enterValidPhone": "Enter valid 10-digit number",
+  "@enterValidPhone": {
+    "description": "Phone validation error"
+  },
+  "pleaseEnterPassword": "Please enter a password.",
+  "@pleaseEnterPassword": {
+    "description": "Password required error"
+  },
+  "enterValidPhoneNumber": "Enter a valid 10-digit phone number",
+  "@enterValidPhoneNumber": {
+    "description": "Phone number validation error"
+  },
+  "pleaseEnterEmail": "Please enter an email.",
+  "@pleaseEnterEmail": {
+    "description": "Email required error"
+  },
+  "loginFailed": "Login failed",
+  "@loginFailed": {
+    "description": "Login error message"
+  },
+  "noUserFound": "No user found.",
+  "@noUserFound": {
+    "description": "User not found error"
+  },
+  "incorrectPassword": "Incorrect password.",
+  "@incorrectPassword": {
+    "description": "Wrong password error"
+  },
+  "invalidEmailFormat": "Invalid email format.",
+  "@invalidEmailFormat": {
+    "description": "Invalid email error"
+  },
+  "accountAlreadyExists": "Account already exists.",
+  "@accountAlreadyExists": {
+    "description": "Email already in use error"
+  },
+  "passwordTooWeak": "Password is too weak.",
+  "@passwordTooWeak": {
+    "description": "Weak password error"
+  },
+  "invalidEmail": "Invalid email.",
+  "@invalidEmail": {
+    "description": "Invalid email error"
+  },
+  "signupFailed": "Signup failed. Try again.",
+  "@signupFailed": {
+    "description": "Signup error message"
+  },
+  "settings": "SETTINGS",
+  "@settings": {
+    "description": "Settings page title"
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile settings option"
+  },
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications settings option"
+  },
+  "helpSupport": "Help & Support",
+  "@helpSupport": {
+    "description": "Help and support option"
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout option"
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Home navigation label"
+  },
+  "monitoring": "Monitoring",
+  "@monitoring": {
+    "description": "Monitoring navigation label"
+  },
+  "irrigation": "Irrigation",
+  "@irrigation": {
+    "description": "Irrigation navigation label"
+  },
+  "monitor": "Monitor",
+  "@monitor": {
+    "description": "Monitor navigation label"
+  },
+  "hiFarmer": "Hi Farmer 👨‍🌾",
+  "@hiFarmer": {
+    "description": "Dashboard greeting"
+  },
+  "currentField": "Current Field:",
+  "@currentField": {
+    "description": "Current field label"
+  },
+  "field": "Field {number}",
+  "@field": {
+    "description": "Field label with number",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "today": "Today",
+  "@today": {
+    "description": "Today label"
+  },
+  "moisture": "Moisture: {value}%",
+  "@moisture": {
+    "description": "Moisture reading",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "humidity": "Humidity: {value}%",
+  "@humidity": {
+    "description": "Humidity reading",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "myFields": "My Fields",
+  "@myFields": {
+    "description": "My fields feature title"
+  },
+  "pestScan": "Pest Scan",
+  "@pestScan": {
+    "description": "Pest scan feature title"
+  },
+  "cropGuide": "Crop Guide",
+  "@cropGuide": {
+    "description": "Crop guide feature title"
+  },
+  "pestDisease": "Pest & Disease",
+  "@pestDisease": {
+    "description": "Pest and disease feature title"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language settings option"
+  },
+  "selectLanguage": "Select Language",
+  "@selectLanguage": {
+    "description": "Language selection dialog title"
+  },
+  "english": "English",
+  "@english": {
+    "description": "English language name"
+  },
+  "hindi": "हिंदी",
+  "@hindi": {
+    "description": "Hindi language name"
+  },
+  "nepali": "नेपाली",
+  "@nepali": {
+    "description": "Nepali language name"
+  },
+  "pestDetection": "Pest Detection",
+  "@pestDetection": {
+    "description": "Pest detection page title"
+  },
+  "photo": "Photo",
+  "@photo": {
+    "description": "Photo button label"
+  },
+  "video": "Video",
+  "@video": {
+    "description": "Video button label"
+  },
+  "stop": "Stop",
+  "@stop": {
+    "description": "Stop button label"
+  },
+  "aiDetectionResult": "AI Detection Result",
+  "@aiDetectionResult": {
+    "description": "AI detection result section title"
+  },
+  "pestDiseaseLabel": "Pest / Disease:",
+  "@pestDiseaseLabel": {
+    "description": "Pest/disease label"
+  },
+  "severity": "Severity:",
+  "@severity": {
+    "description": "Severity label"
+  },
+  "organicRemedy": "Organic Remedy:",
+  "@organicRemedy": {
+    "description": "Organic remedy label"
+  },
+  "awaitingImage": "Awaiting image...",
+  "@awaitingImage": {
+    "description": "Awaiting image message"
+  },
+  "back": "BACK",
+  "@back": {
+    "description": "Back button label"
+  },
+  "fertilizer": "Fertilizer",
+  "@fertilizer": {
+    "description": "Fertilizer button label"
+  },
+  "cropIntelligence": "Crop Intelligence",
+  "@cropIntelligence": {
+    "description": "Crop intelligence page title"
+  },
+  "crop": "Crop",
+  "@crop": {
+    "description": "Crop label"
+  },
+  "growthStage": "Growth Stage",
+  "@growthStage": {
+    "description": "Growth stage label"
+  },
+  "healthStatus": "Health Status",
+  "@healthStatus": {
+    "description": "Health status label"
+  },
+  "estimatedHarvest": "Estimated Harvest",
+  "@estimatedHarvest": {
+    "description": "Estimated harvest label"
+  },
+  "growthProgress": "Growth Progress",
+  "@growthProgress": {
+    "description": "Growth progress label"
+  },
+  "idealVsCurrent": "Ideal vs Current",
+  "@idealVsCurrent": {
+    "description": "Ideal vs current section title"
+  },
+  "recommendedIrrigation": "Recommended Irrigation",
+  "@recommendedIrrigation": {
+    "description": "Recommended irrigation button"
+  },
+  "bestPractices": "Best Practices",
+  "@bestPractices": {
+    "description": "Best practices button"
+  },
+  "waterNow": "Water Now",
+  "@waterNow": {
+    "description": "Water now button"
+  },
+  "fertilizerPlan": "Fertilizer Plan",
+  "@fertilizerPlan": {
+    "description": "Fertilizer plan button"
+  },
+  "pestDiseases": "Pest & Diseases",
+  "@pestDiseases": {
+    "description": "Pest and diseases page title"
+  },
+  "cause": "Cause:",
+  "@cause": {
+    "description": "Cause label"
+  },
+  "effect": "Effect:",
+  "@effect": {
+    "description": "Effect label"
+  },
+  "realTimeMonitoring": "Real-Time Monitoring",
+  "@realTimeMonitoring": {
+    "description": "Real-time monitoring page title"
+  },
+  "liveSensorValues": "Live sensor values updating automatically",
+  "@liveSensorValues": {
+    "description": "Live sensor values message"
+  },
+  "temperature": "Temperature",
+  "@temperature": {
+    "description": "Temperature label"
+  },
+  "soilPh": "Soil pH",
+  "@soilPh": {
+    "description": "Soil pH label"
+  },
+  "status": "Status:",
+  "@status": {
+    "description": "Status label"
+  },
+  "low": "Low",
+  "@low": {
+    "description": "Low status"
+  },
+  "high": "High",
+  "@high": {
+    "description": "High status"
+  },
+  "good": "Good",
+  "@good": {
+    "description": "Good status"
+  },
+  "hot": "Hot",
+  "@hot": {
+    "description": "Hot status"
+  },
+  "cold": "Cold",
+  "@cold": {
+    "description": "Cold status"
+  },
+  "normal": "Normal",
+  "@normal": {
+    "description": "Normal status"
+  },
+  "optimal": "Optimal",
+  "@optimal": {
+    "description": "Optimal status"
+  },
+  "unbalanced": "Unbalanced",
+  "@unbalanced": {
+    "description": "Unbalanced status"
+  },
+  "npkLevelStatus": "NPK Level Status",
+  "@npkLevelStatus": {
+    "description": "NPK level status title"
+  },
+  "openCropIntelligence": "Open Crop Intelligence",
+  "@openCropIntelligence": {
+    "description": "Open crop intelligence button"
+  },
+  "soilMoisture": "Soil Moisture (%)",
+  "@soilMoisture": {
+    "description": "Soil moisture graph title"
+  },
+  "temperatureCelsius": "Temperature (°C)",
+  "@temperatureCelsius": {
+    "description": "Temperature graph title"
+  },
+  "humidityPercent": "Humidity (%)",
+  "@humidityPercent": {
+    "description": "Humidity graph title"
+  },
+  "npkLevels": "NPK Levels",
+  "@npkLevels": {
+    "description": "NPK levels graph title"
+  },
+  "irrigationControls": "Irrigation Controls",
+  "@irrigationControls": {
+    "description": "Irrigation controls section title"
+  },
+  "pumpStatus": "Pump Status",
+  "@pumpStatus": {
+    "description": "Pump status label"
+  },
+  "autoMode": "Auto Mode",
+  "@autoMode": {
+    "description": "Auto mode label"
+  },
+  "addWateringTime": "Add Watering Time",
+  "@addWateringTime": {
+    "description": "Add watering time button"
+  },
+  "alerts": "Alerts",
+  "@alerts": {
+    "description": "Alerts page title"
+  },
+  "lastUpdated": "Last Updated:",
+  "@lastUpdated": {
+    "description": "Last updated label"
+  },
+  "todaysAlerts": "TODAY'S ALERTS",
+  "@todaysAlerts": {
+    "description": "Today's alerts section title"
+  },
+  "yesterday": "YESTERDAY",
+  "@yesterday": {
+    "description": "Yesterday section title"
+  },
+  "highTemperature": "High Temperature",
+  "@highTemperature": {
+    "description": "High temperature alert"
+  },
+  "lowMoistureDetected": "Low Moisture Detected",
+  "@lowMoistureDetected": {
+    "description": "Low moisture alert"
+  },
+  "irrigationComplete": "Irrigation Complete",
+  "@irrigationComplete": {
+    "description": "Irrigation complete alert"
+  },
+  "pumpTurnedOn": "Pump Turned ON",
+  "@pumpTurnedOn": {
+    "description": "Pump turned on alert"
+  }
+}
+

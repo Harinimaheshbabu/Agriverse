@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "628602989902",
+    "firebase_url": "https://agriverse-ce114-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "agriverse-ce114",
+    "storage_bucket": "agriverse-ce114.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:628602989902:android:2cbe7936bdd214c53cc21f",
+        "android_client_info": {
+          "package_name": "com.company.agriverse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArKqFLe_v6OpV4A1NralQ7yCQvN2D0-zU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
